@@ -626,9 +626,10 @@ h2, h3 {
 .tag-python { background-color: #3776AB; } 
 .tag-java { background-color: #5382A1; } 
 .tag-c { background-color: #A8B9CC; color: #333; } 
-
-.tag-react { background-color: #61DAFB; color: #000; } 
-.tag-tailwind { background-color: #06B6D4; } 
+.tag-dapper {background-color: #ec0478; color:#efddd8;}
+.tag-react { background-color: #61DAFB; color: #01307b; } 
+.tag-angular {background-color: #f73213; color: #FFF;}
+.tag-tailwind { background-color: #059db7; } 
 .tag-vite { background-color: #646CFF; } 
 .tag-orm { background-color: #0081CB; } 
 
