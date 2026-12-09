@@ -39,7 +39,7 @@ const translations = {
     nav_skills: "Habilidades",
     nav_contact: "Contacto",
     title_hi: "Hola, soy ",
-    header_desc: "Desarrollador web enfocado en crear soluciones eficientes. Actualmente curso mi ultimo en la Universidad de Guanajuato y trabajo como desarrollador backend .NET en la Secretaría de Finanzas del Estado de Guanajuato. Me apasiona combinar creatividad y lógica, ya sea construyendo proyectos web full-stack, participando en <a href='gallery.html' style='color: var(--aquaLigth); text-decoration: underline; font-weight: bold;'>hackatones</a> o diseñando sistemas robustos.",
+    header_desc: "Desarrollador web enfocado en crear soluciones eficientes. Actualmente curso mi ultimo semestre en la Universidad de Guanajuato y trabajo como desarrollador backend .NET en la Secretaría de Finanzas del Estado de Guanajuato. Me apasiona combinar creatividad y lógica, ya sea construyendo proyectos web full-stack, participando en <a href='gallery.html' style='color: var(--aquaLigth); text-decoration: underline; font-weight: bold;'>hackatones</a> o diseñando sistemas robustos.",
     header_cv: "Este es mi CV",
     cv_link: "src/files/CV_DanteSolorzanoFerrer.pdf",
     projects_title: "Esto es en lo que he trabajado",
